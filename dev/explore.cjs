@@ -143,7 +143,8 @@ const open = require('./check.cjs'),
         })
       } else {
         await read(() => {
-          sim(1130)
+          // The hint waits for any active line to finish after the idle threshold.
+          for (let i = 0; i < 2100 && !seamCheck.hinted; i++) sim()
           render()
           if (!seamCheck.hinted || access(seamCheck.door)) throw Error('wrong wait')
         })
