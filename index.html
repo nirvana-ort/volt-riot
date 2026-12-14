@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>逆电 · VOLT RIOT</title>
+<meta name="theme-color" content="#090910">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%232333ff' d='M0 0h32v32H0z'/%3E%3Cpath fill='yellow' d='M19 2 5 19h10l-4 12L28 13H17z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+<canvas id="screen" width="1440" height="810"></canvas>
+<section id="home">
+  <div id="poster"></div><div id="embers"></div>
+  <div id="brand"><img src="assets/logo.webp" alt="逆电"><div class="sub"><i></i>VOLT RIOT<i></i></div></div>
+  <nav>
+    <button data-do="play" class="play yellow"><span data-icon="play"></span>开始行动<b class="fast">❯❯</b></button>
+    <div class="row"><button data-do="gear"><span data-icon="case"></span>装备库</button><button data-do="help"><span data-icon="book"></span>战斗指南</button></div>
+    <div class="row"><button data-do="market"><span data-icon="trade"></span>回收市场</button><button data-do="shop"><span data-icon="star"></span>外观商城</button></div>
+  </nav>
+  <div class="version"><div class="barcode"></div>DEMO &nbsp; // &nbsp; V.5.0</div>
+</section>
+<div id="touch"></div>
+<div id="tools"></div>
+<section id="overlay" hidden></section>
+<div id="notice"></div>
+<div id="loading"><b>VOLT RIOT</b><div><i></i></div></div>
+</main>
+<div id="turn">请横屏游玩</div>
+<script src="sound.js"></script>
+<script src="game.js"></script>
+<script src="economy.js"></script>
+<script src="foes.js"></script>
+<script src="moves.js"></script>
+<script src="ink.js"></script>
+<script src="animation.js"></script>
+<script src="world.js"></script>
+<script src="dialogue.js"></script>
+<script src="rin.js"></script>
+<script src="draw.js"></script>
+<script src="explore.js"></script>
+<script src="hub.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>
